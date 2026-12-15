@@ -48,6 +48,11 @@ Please follow these guidelines:
 6. Follow repository-specific contribution guidelines.
 7. Respect intellectual property and software licensing.
 
+
+Please review our Code of Conduct before participating:
+
+https://github.com/Passero-Associates/community/blob/main/CODE_OF_CONDUCT.md
+
 ## Reporting Issues
 
 For bugs or feature requests related to a specific software project, use that project's GitHub Issues or Discussions when available.
