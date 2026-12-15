@@ -53,6 +53,10 @@ Please review our Code of Conduct before participating:
 
 https://github.com/Passero-Associates/community/blob/main/CODE_OF_CONDUCT.md
 
+For private vulnerability reporting and responsible disclosure, please review our Security Policy:
+
+https://github.com/Passero-Associates/community/blob/main/SECURITY.md
+
 ## Reporting Issues
 
 For bugs or feature requests related to a specific software project, use that project's GitHub Issues or Discussions when available.
